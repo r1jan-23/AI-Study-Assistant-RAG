@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Uploaded files
+Backend/Uploads/
+
+# Chroma Vector DB
+Backend/Data/chroma_db/
+
+# PDFs
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
